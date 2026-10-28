@@ -33,5 +33,12 @@
     "description": "What to gather, the order of the screens, how long it takes to go active and where registrations get stuck. A plain guide to SAM.gov for small contractors.",
     "date": "2026-10-21",
     "service": "capability"
+  },
+  {
+    "slug": "how-to-read-an-rfp",
+    "title": "How to Read an RFP: Instructions, Evaluation Criteria and Amendments",
+    "description": "Where the instructions, evaluation factors and amendments sit in a federal or Mississippi RFP, the order to read them in, and what to write down as you go.",
+    "date": "2026-10-28",
+    "service": "proposal"
   }
 ]
