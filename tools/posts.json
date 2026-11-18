@@ -54,5 +54,12 @@
     "description": "Why large primes need small subcontractors, where to find them, how to approach them, and the federal rules that protect small subs, with Mississippi resources.",
     "date": "2026-11-11",
     "service": "capability"
+  },
+  {
+    "slug": "sba-certification-programs-compared",
+    "title": "SBA Certification Programs Compared: 8(a), HUBZone, WOSB and VetCert",
+    "description": "How SBA's 8(a), HUBZone, women-owned and veteran-owned certifications differ: who qualifies, what each one gets you, the 2026 8(a) rule change and how to apply.",
+    "date": "2026-11-18",
+    "service": "capability"
   }
 ]
