@@ -89,5 +89,12 @@
     "description": "What sources sought notices and RFIs are, why answering one can help get a job set aside for small business, and what a strong response includes.",
     "date": "2026-12-16",
     "service": "capability"
+  },
+  {
+    "slug": "read-bid-tabulation-lost-bid",
+    "title": "How to Read a Bid Tabulation and Learn From a Lost Bid",
+    "description": "Where to find bid tabs for federal, Mississippi DFA and MDOT jobs, how to read the spread and line items, and what to do next, including federal debriefings.",
+    "date": "2026-12-23",
+    "service": "review"
   }
 ]
