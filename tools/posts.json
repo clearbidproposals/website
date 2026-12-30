@@ -96,5 +96,12 @@
     "description": "Where to find bid tabs for federal, Mississippi DFA and MDOT jobs, how to read the spread and line items, and what to do next, including federal debriefings.",
     "date": "2026-12-23",
     "service": "review"
+  },
+  {
+    "slug": "bid-mississippi-city-county-work",
+    "title": "Bidding Mississippi City and County Work: Where and How",
+    "description": "Where Mississippi counties and cities advertise construction bids, how much time you get, and the envelope, license and bond rules that decide if your bid is opened.",
+    "date": "2026-12-30",
+    "service": "proposal"
   }
 ]
